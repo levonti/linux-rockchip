@@ -55,6 +55,16 @@ dtbo-$(CONFIG_ARCH_ROCKCHIP) += \
 	rock-5b-rpi-camera-v2.dtbo \
 	rock-5b-radxa-camera-4k.dtbo \
 	rock-5b-sata.dtbo \
+	rock-5b-plus-cam0-okdo-5mp-camera.dts \
+	rock-5b-plus-cam0-radxa-camera-4k.dts \
+	rock-5b-plus-cam0-radxa-camera-8m-219.dts \
+	rock-5b-plus-cam0-rpi-camera-v1p3.dts \
+	rock-5b-plus-cam0-rpi-camera-v2.dts \
+	rock-5b-plus-cam1-okdo-5mp-camera.dts \
+	rock-5b-plus-cam1-radxa-camera-4k.dts \
+	rock-5b-plus-cam1-radxa-camera-8m-219.dts \
+	rock-5b-plus-cam1-rpi-camera-v1p3.dts \
+	rock-5b-plus-cam1-rpi-camera-v2.dts \
 	rock-5t-radxa-display-10fhd.dtbo \
 	rock-5-itx-radxa-camera-4k-on-cam0.dtbo \
 	rock-5-itx-radxa-camera-4k-on-cam1.dtbo \
